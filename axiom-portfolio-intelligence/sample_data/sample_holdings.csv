@@ -1,0 +1,21 @@
+Ticker,Name,Asset Class,Sector,Weight
+AAPL,Apple Inc,Equity,Technology,8
+MSFT,Microsoft Corp,Equity,Technology,8
+NVDA,NVIDIA Corp,Equity,Technology,7
+GOOGL,Alphabet Inc,Equity,Communication Services,6
+META,Meta Platforms Inc,Equity,Communication Services,5
+AMZN,Amazon.com Inc,Equity,Consumer Discretionary,6
+TSLA,Tesla Inc,Equity,Consumer Discretionary,4
+JPM,JPMorgan Chase,Equity,Financials,6
+BAC,Bank of America Corp,Equity,Financials,4
+XOM,Exxon Mobil Corp,Equity,Energy,5
+JNJ,Johnson & Johnson,Equity,Health Care,5
+PFE,Pfizer Inc,Equity,Health Care,4
+DIS,Walt Disney Co,Equity,Communication Services,4
+INTC,Intel Corp,Equity,Technology,4
+WBA,Walgreens Boots Alliance,Equity,Consumer Staples,3
+F,Ford Motor Co,Equity,Consumer Discretionary,3
+T,AT&T Inc,Equity,Communication Services,3
+GLD,SPDR Gold Shares,Commodity ETF,Gold,5
+TLT,iShares 20+ Year Treasury Bond ETF,Bond ETF,Fixed Income,5
+IWM,iShares Russell 2000 ETF,Equity ETF,Small Cap,5

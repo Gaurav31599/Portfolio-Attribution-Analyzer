@@ -13,15 +13,6 @@ Investment and wealth teams need auditable ways to translate holdings and market
 - Fintech product teams building reporting workflows
 - Recruiters assessing Python, analytics, data validation, and financial product thinking
 
-## Screenshots
-
-After running the app, add screenshots of:
-
-- Executive Overview KPI cards and growth chart
-- Position Contribution & Benchmark Comparison
-- Risk Analytics and correlation heatmap
-- Stress Testing scenario results
-- Rebalancing Review drift table
 
 ## Features
 

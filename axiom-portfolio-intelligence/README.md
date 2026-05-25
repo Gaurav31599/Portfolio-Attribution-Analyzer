@@ -126,19 +126,6 @@ This is not investment advice and not a live production platform.
 - no live trading or order management
 
 Production extensions would include governed licensed data, benchmark holdings, transaction lots, data lineage, user access controls, audit logs, and deployment monitoring.
-
-## CV-Ready Project Bullets
-
-- Built a modular Python/Streamlit portfolio intelligence dashboard covering buy-and-hold performance, benchmark comparison, contribution analysis, risk metrics, stress testing, and rebalancing review.
-- Implemented tested financial analytics including contribution reconciliation, drawdown, tracking error, information ratio, beta, Jensen's alpha, VaR/CVaR, and deterministic scenario analysis with clear governance boundaries.
-
-## Interview Talking Points
-
-- Why Active Return is not the same as alpha
-- How contribution reconciles under a buy-and-hold initial-weight model
-- Why full Brinson attribution requires benchmark constituent exposures
-- What would need to change for institutional production deployment
-
 ## Suggested GitHub Repository Description
 
 Institutional-style portfolio performance, contribution, risk, stress testing, and rebalancing dashboard built with Python and Streamlit.
